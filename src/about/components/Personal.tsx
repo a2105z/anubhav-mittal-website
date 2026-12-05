@@ -22,7 +22,7 @@ const TILES: Tile[] = [
   {
     eyebrow: "Citizenship",
     title: "United States citizen",
-    description: "Based in Chicago.",
+    description: "Based in East Hanover.",
   },
 ];
 

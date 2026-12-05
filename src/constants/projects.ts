@@ -25,6 +25,44 @@ export type Experience = {
 
 export const EXPERIENCES: Experience[] = [
   {
+    company: "Mondelez International (NASDAQ : MDLZ)",
+    monogram: "MDLZ",
+    logo: "/icons/organizations/mondelez.png",
+    logoFull: true,
+    location: "East Hanover, New Jersey, United States | Chicago, Illinois, United States",
+    startDate: "2027",
+    endDate: "2033",
+    summary:
+      "Six years at Mondelez International, a global snacking company. He was Senior Vice President, Global Financial Planning & Analysis and Treasury in Chicago from 2027 to 2030, and Senior Vice President and Chief Financial Officer, North America in East Hanover, New Jersey from 2030 to 2033.",
+    roles: [
+      {
+        title: "Senior Vice President and Chief Financial Officer, North America",
+        dateRange: "2030 - 2033",
+        location: "East Hanover, New Jersey, United States",
+        highlights: [
+          "Serve as Senior Vice President and Chief Financial Officer, North America from 2030 to 2033 — co-owning the regional P&L with the North America president across financial planning, commercial finance, controllership, and cash.",
+          "Own the annual plan, the forecast, the long-range plan, and S&OP with the business presidents and finance leaders, so price, mix, trade, and volume close against plan, forecast, and prior year.",
+          "Partner with Commercial, Operations, and Supply Chain on pricing, cost, inventory, and working capital, holding margin and cash to the plan.",
+          "Set capital allocation and productivity with the regional leadership team — business cases, return thresholds, and a review cadence tied to volume, margin, and cash.",
+          "Carry North America's results into the enterprise finance reviews with the Chief Financial Officer — the drivers, the forecast, and the calls on the plan.",
+        ],
+      },
+      {
+        title:
+          "Senior Vice President, Global Financial Planning & Analysis and Treasury",
+        dateRange: "2027 - 2030",
+        location: "Chicago, Illinois, United States",
+        highlights: [
+          "Lead global financial planning and analysis and treasury from 2027 to 2030 — the enterprise plan, the forecast, the long-range plan, liquidity, and funding.",
+          "Partner with the Chief Financial Officer and the business CFOs on planning assumptions, forecast governance, and the review cadence that holds execution to volume, margin, and cash.",
+          "Set treasury policy across cash, debt, foreign exchange, and liquidity, and align funding and the balance sheet with the capital plan.",
+          "Standardize financial planning, forecasting, and performance management across regions through common assumptions, metrics, and governance.",
+          "In 2030, move from this seat into Senior Vice President and Chief Financial Officer, North America.",
+        ],
+      },
+    ],
+  },
+  {
     company: "Archer-Daniels-Midland Company (NYSE : ADM)",
     monogram: "ADM",
     logo: "/icons/organizations/adm.png",

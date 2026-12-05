@@ -13,7 +13,7 @@ const Subheader: React.FC<{ delay: number }> = ({ delay }) => {
         }}
         className="text-white font-light text-[1.3rem] leading-snug sm:text-[1.6rem] tracking-tight"
       >
-        Vice President, Global Business Development and Strategic Finance
+        Senior Vice President and Chief Financial Officer, North America
       </motion.p>
 
       <motion.p
@@ -26,7 +26,9 @@ const Subheader: React.FC<{ delay: number }> = ({ delay }) => {
         }}
         className="text-white/75 text-[13px] sm:text-sm tracking-wide"
       >
-        Archer-Daniels-Midland
+        Mondelez International
+        <span className="mx-2 text-white/30">·</span>
+        East Hanover
         <span className="mx-2 text-white/30">·</span>
         Chicago
       </motion.p>

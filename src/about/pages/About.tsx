@@ -48,9 +48,9 @@ const About: React.FC = () => {
             <div className="md:col-span-4 lg:col-span-3 flex flex-col items-center md:items-start">
               <PortraitFrame />
               <p className="mt-4 text-[11px] uppercase tracking-eyebrow text-slate-400 text-center md:text-left max-w-[340px]">
-                Vice President, Global Business Development and Strategic Finance
+                Senior Vice President and Chief Financial Officer, North America
                 <span className="block mt-1 normal-case tracking-normal text-[13px] text-slate-500">
-                  Archer-Daniels-Midland
+                  Mondelez International
                 </span>
               </p>
             </div>
@@ -68,15 +68,12 @@ const About: React.FC = () => {
                   viewport={{ once: true, amount: 0.4 }}
                   transition={{ duration: 0.45 }}
                 >
-                  Anubhav Mittal is Vice President, Global Business
-                  Development and Strategic Finance at Archer-Daniels-Midland
-                  Company. He leads enterprise capital allocation, investment
-                  planning, and portfolio actions for about $1.5&nbsp;billion of
-                  annual capital and strategic investment. He previously served
-                  as Vice President and Chief Financial Officer of Nutrition, an
-                  approximately $8&nbsp;billion business, and of Global Pet
-                  Solutions, a nearly $1&nbsp;billion business — co-owning the
-                  P&amp;L in both.
+                  Anubhav Mittal is Senior Vice President and Chief Financial
+                  Officer, North America at Mondelez International, serving from
+                  2030 to 2033 in East Hanover, New Jersey. From 2027 to 2030 he was Senior
+                  Vice President, Global Financial Planning &amp; Analysis and
+                  Treasury in Chicago, leading the enterprise plan, forecast,
+                  liquidity, and funding.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0, y: 8 }}
@@ -86,12 +83,18 @@ const About: React.FC = () => {
                 >
                   He brings more than 30 years in finance, corporate strategy,
                   and business transformation across global, publicly traded
-                  consumer products and agribusiness. Before ADM, he was Vice
-                  President, North America Financial Planning &amp; Analysis at
-                  Kellogg Company, for a business of about $9&nbsp;billion, and
-                  also served as Chief-of-Staff to the North America President.
-                  He has led or co-led about $12&nbsp;billion of transactions
-                  through close and value capture.
+                  consumer products and agribusiness. At Archer-Daniels-Midland
+                  he was Vice President, Global Business Development and
+                  Strategic Finance, and before that Vice President and Chief
+                  Financial Officer of Nutrition, an approximately
+                  $8&nbsp;billion business, and of Global Pet Solutions, a
+                  nearly $1&nbsp;billion business — co-owning the P&amp;L in
+                  both. Before ADM, he was Vice President, North America
+                  Financial Planning &amp; Analysis at Kellogg Company, for a
+                  business of about $9&nbsp;billion, and also served as
+                  Chief-of-Staff to the North America President. He has led or
+                  co-led about $12&nbsp;billion of transactions through close
+                  and value capture.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0, y: 8 }}
