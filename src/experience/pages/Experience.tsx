@@ -10,8 +10,8 @@ const Experience: React.FC = () => {
         <Wrapper>
           <SectionHeader
             eyebrow="Experience"
-            title="Operating career"
-            description="President and Chief Executive Officer of Central Garden & Pet from 2033 to 2041, after Senior Vice President and President, Pet Consumer Products, and Chief Strategy Officer, and Senior Vice President, Strategic Growth & Investments (Chief Strategy Officer). Before Central, roles in consumer packaged goods, agribusiness, and advisory."
+            title="Finance career"
+            description="Vice President, Global Business Development and Strategic Finance at Archer-Daniels-Midland, after Chief Financial Officer of Nutrition and of Global Pet Solutions, and Vice President, Corporate Development and Mergers & Acquisitions. Before ADM, finance and advisory roles in consumer packaged goods."
           />
           <div className="mt-10">
           <ol className="relative">

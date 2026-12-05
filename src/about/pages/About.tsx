@@ -34,8 +34,8 @@ const PortraitFrame: React.FC = () => {
 };
 
 const STATS = [
-  { value: "$3.1B", label: "Company net sales" },
-  { value: "30+", label: "Years in CPG" },
+  { value: "$8B", label: "Nutrition business" },
+  { value: "30+", label: "Years in finance" },
   { value: "$12B+", label: "Transactions led" },
 ];
 
@@ -48,9 +48,9 @@ const About: React.FC = () => {
             <div className="md:col-span-4 lg:col-span-3 flex flex-col items-center md:items-start">
               <PortraitFrame />
               <p className="mt-4 text-[11px] uppercase tracking-eyebrow text-slate-400 text-center md:text-left max-w-[340px]">
-                President and Chief Executive Officer
+                Vice President, Global Business Development and Strategic Finance
                 <span className="block mt-1 normal-case tracking-normal text-[13px] text-slate-500">
-                  Central Garden &amp; Pet
+                  Archer-Daniels-Midland
                 </span>
               </p>
             </div>
@@ -58,7 +58,7 @@ const About: React.FC = () => {
             <div className="md:col-span-8 lg:col-span-9">
               <SectionHeader
                 eyebrow="About"
-                title="CPG operating executive"
+                title="Strategic finance executive"
               />
 
               <div className="mt-7 max-w-3xl space-y-4 text-[16.5px] sm:text-[17.5px] leading-[1.7] text-slate-600">
@@ -68,15 +68,15 @@ const About: React.FC = () => {
                   viewport={{ once: true, amount: 0.4 }}
                   transition={{ duration: 0.45 }}
                 >
-                  Anubhav Mittal is President and Chief Executive Officer of
-                  Central Garden &amp; Pet Company, serving from 2033 to 2041.
-                  In that seat he grew the company from about $3.1&nbsp;billion
-                  to about $8&nbsp;billion and helped it become a Fortune 500
-                  publicly traded company. Before that, from 2029 to 2033, he
-                  was Senior Vice President and President, Pet Consumer
-                  Products, and Chief Strategy Officer. He joined in 2027
-                  as Senior Vice President, Strategic Growth &amp; Investments
-                  (Chief Strategy Officer), and held that seat until 2029.
+                  Anubhav Mittal is Vice President, Global Business
+                  Development and Strategic Finance at Archer-Daniels-Midland
+                  Company. He leads enterprise capital allocation, investment
+                  planning, and portfolio actions for about $1.5&nbsp;billion of
+                  annual capital and strategic investment. He previously served
+                  as Vice President and Chief Financial Officer of Nutrition, an
+                  approximately $8&nbsp;billion business, and of Global Pet
+                  Solutions, a nearly $1&nbsp;billion business — co-owning the
+                  P&amp;L in both.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0, y: 8 }}
@@ -86,18 +86,10 @@ const About: React.FC = () => {
                 >
                   He brings more than 30 years in finance, corporate strategy,
                   and business transformation across global, publicly traded
-                  consumer products and agribusiness. At Archer-Daniels-Midland
-                  he most recently served as Vice President, Global Business
-                  Development, leading organic and acquisitive growth. He
-                  previously served as Vice President and Chief Financial
-                  Officer of Nutrition, an approximately $8&nbsp;billion
-                  business, and of Global Pet Solutions, a nearly
-                  $1&nbsp;billion business — co-owning the P&amp;L in both, and
-                  overseeing financial strategy, portfolio management, and
-                  growth across a multi-geography operating footprint. Before
-                  ADM, he was Vice President, North America Financial Planning
-                  &amp; Analysis, and Chief-of-Staff to North America President
-                  at Kellogg Company, for a business of about $9&nbsp;billion.
+                  consumer products and agribusiness. Before ADM, he was Vice
+                  President, North America Financial Planning &amp; Analysis at
+                  Kellogg Company, for a business of about $9&nbsp;billion, and
+                  also served as Chief-of-Staff to the North America President.
                   He has led or co-led about $12&nbsp;billion of transactions
                   through close and value capture.
                 </motion.p>

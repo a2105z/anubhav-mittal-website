@@ -13,7 +13,7 @@ const Subheader: React.FC<{ delay: number }> = ({ delay }) => {
         }}
         className="text-white font-light text-[1.3rem] leading-snug sm:text-[1.6rem] tracking-tight"
       >
-        President and Chief Executive Officer
+        Vice President, Global Business Development and Strategic Finance
       </motion.p>
 
       <motion.p
@@ -26,9 +26,7 @@ const Subheader: React.FC<{ delay: number }> = ({ delay }) => {
         }}
         className="text-white/75 text-[13px] sm:text-sm tracking-wide"
       >
-        Central Garden &amp; Pet
-        <span className="mx-2 text-white/30">·</span>
-        Walnut Creek
+        Archer-Daniels-Midland
         <span className="mx-2 text-white/30">·</span>
         Chicago
       </motion.p>
@@ -43,7 +41,7 @@ const Subheader: React.FC<{ delay: number }> = ({ delay }) => {
         }}
         className="pt-1 text-[12px] sm:text-[13px] uppercase tracking-eyebrow text-brand-gold/90"
       >
-        CPG P&amp;L Operating Executive
+        Strategic Finance Executive
       </motion.p>
     </div>
   );

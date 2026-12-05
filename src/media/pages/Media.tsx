@@ -61,7 +61,7 @@ const Media: React.FC = () => {
           <SectionHeader
             eyebrow="Media"
             title="Selected press"
-            description="Profiles on his work as a CPG P&L operating executive — capital, transactions, and how the business is run."
+            description="Profiles on his work in strategic finance, corporate development, and capital allocation."
           />
         </Wrapper>
       </section>

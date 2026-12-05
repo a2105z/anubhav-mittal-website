@@ -281,7 +281,7 @@ const ContactForm: React.FC = () => {
                   {LOCATION}
                 </p>
                 <p className="mt-1 text-[13px] text-slate-500">
-                  Central Garden &amp; Pet
+                  Archer-Daniels-Midland
                 </p>
               </div>
             </motion.aside>

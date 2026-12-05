@@ -25,55 +25,6 @@ export type Experience = {
 
 export const EXPERIENCES: Experience[] = [
   {
-    company: "Central Garden & Pet Company (NASDAQ : CENT)",
-    monogram: "CENT",
-    logo: "/icons/organizations/central-garden.png",
-    logoFull: true,
-    location: "Walnut Creek, California, United States",
-    startDate: "2027",
-    endDate: "2041",
-    summary:
-      "Fourteen years at Central Garden & Pet in Walnut Creek, a pet and garden company. He served as Senior Vice President, Strategic Growth & Investments (Chief Strategy Officer) from 2027 to 2029, as Senior Vice President and President, Pet Consumer Products, and Chief Strategy Officer from 2029 to 2033, and as President and Chief Executive Officer from 2033 to 2041, growing the company from about $3.1 billion to about $8 billion and helping it become a Fortune 500 publicly traded company.",
-    roles: [
-      {
-        title: "President and Chief Executive Officer",
-        dateRange: "2033 — 2041",
-        location: "Walnut Creek, California, United States",
-        highlights: [
-          "Lead Central Garden & Pet as President and Chief Executive Officer from 2033 to 2041 — growing net sales from ~$3.1B to ~$8B across Pet and Garden and helping the company become a Fortune 500 publicly traded company, with Pennington, Kaytee, Nylabone, and Aqueon, and with strategy, the P&L, sales, and cash in one office.",
-          "Complete four acquisitions and bring them into the operating company — from the case through close, the plant and brand handover, and value capture — holding each to return, cash, and a Year-3 lookback so acquired sales earn the shelf rather than sit beside the plan.",
-          "Hold the organic book on the path to ~$8B with the segment presidents — price, distribution, trade, and the retailer book — so garden seasons and pet resets close on volume and mix, and organic growth stays positive while the four acquisitions scale.",
-          "Expand the Executive Leadership Team as the company scales to ~$8B — building the commercial, supply chain, and segment leadership a Fortune 500 portfolio requires, and running one operating cadence versus plan, forecast, and prior year with the Board and the ELT.",
-          "Set capital structure and the dividend with the Chief Financial Officer across CENT and CENTA — aligning the equity narrative and board reporting with a Fortune 500 company at ~$8B of net sales.",
-        ],
-      },
-      {
-        title: "Senior Vice President and President, Pet Consumer Products, and Chief Strategy Officer",
-        dateRange: "2029 — 2033",
-        location: "Walnut Creek, California, United States",
-        highlights: [
-          "From 2029, serve as Senior Vice President and President, Pet Consumer Products, and Chief Strategy Officer — Kaytee, Nylabone, and Aqueon — with the pet P&L, sales, and company strategy in one office.",
-          "Lead sales and the commercial team for the pet aisle — price, distribution, trade, and the customer book — delivering the segment on volume and mix against plan, forecast, and prior year.",
-          "Run the pet business ahead of plan on margin and cash, with productivity and mix into the brands that earn the shelf, and working capital that still covers every reset.",
-          "Set cost, inventory, and the seasonal reset with supply chain, plant, and finance leaders — holding brand investment and capacity to return, cash, and a Year-3 lookback.",
-          "Hold enterprise strategy and the pet P&L to the same volume, margin, and cash, and take the seat into President and Chief Executive Officer in 2033.",
-        ],
-      },
-      {
-        title: "Senior Vice President, Strategic Growth & Investments (Chief Strategy Officer)",
-        dateRange: "2027 — 2029",
-        location: "Walnut Creek, California, United States",
-        highlights: [
-          "Lead enterprise strategy, capital allocation, and portfolio governance across Pet and Garden for Central Garden & Pet, a ~$3.1B company — Pennington, Kaytee, Nylabone, and Aqueon — with more than 95% of sales in the United States.",
-          "Set the long-range plan and the investment cases with the CEO, CFO, and the Board, including William E. Brown, Chairman and founder — business cases, return thresholds, and a review cadence tied to volume, margin, and cash.",
-          "Hold price, distribution, trade, and the retailer book to the plan with the segment presidents and commercial leaders — the garden reset and the pet aisle.",
-          "In 2029, move from this seat into Senior Vice President and President, Pet Consumer Products, and Chief Strategy Officer, so company strategy and the pet P&L close on the same volume, margin, and cash.",
-          "Lead acquisitions, brand investment, and capacity from evaluation through execution — holding each case to return, cash, and a Year-3 lookback — through the end of this seat in 2029.",
-        ],
-      },
-    ],
-  },
-  {
     company: "Archer-Daniels-Midland Company (NYSE : ADM)",
     monogram: "ADM",
     logo: "/icons/organizations/adm.png",
@@ -81,18 +32,18 @@ export const EXPERIENCES: Experience[] = [
     startDate: "2017",
     endDate: "2026",
     summary:
-      "Nearly ten years at Archer-Daniels-Midland in Chicago, a global agribusiness and nutrition company. He was Vice President, Global Business Development; Vice President and Chief Financial Officer of Nutrition, about an $8 billion business, and of Global Pet Solutions, nearly $1 billion, co-owning the P&L in both; and Vice President, Corporate Development and Mergers & Acquisitions.",
+      "Nearly ten years at Archer-Daniels-Midland in Chicago, a global agribusiness and nutrition company. He was Vice President, Global Business Development and Strategic Finance; Vice President and Chief Financial Officer of Nutrition, about an $8 billion business, and of Global Pet Solutions, nearly $1 billion, co-owning the P&L in both; and Vice President, Corporate Development and Mergers & Acquisitions.",
     roles: [
       {
         title:
-          "Vice President, Global Business Development",
+          "Vice President, Global Business Development and Strategic Finance",
         dateRange: "2025 - 2026",
         location: "Chicago, Illinois, United States",
         highlights: [
           "Lead enterprise-wide capital allocation, investment planning, special projects, and governance across business units and regions for ~$1.5B of annual CapEx and strategic investments.",
-          "Set the enterprise investment agenda with the CEO, CFO, and the Executive Leadership Team — business cases, scenarios, return thresholds, and the review cadence that holds execution to value and to capital discipline.",
-          "Hold financial plans, capital, and execution to profitable growth, productivity, margin, and cash with the business-unit presidents, CFOs, and commercial, operations, and supply leaders.",
-          "Ran ADM's Transformation Office: led cross-functional teams executing integrations, carve-outs, joint ventures, and restructurings.",
+          "Partner with the CEO, CFO, and Executive Leadership Team to prioritize initiatives through rigorous business cases, scenario analysis, return thresholds, and KPI-based value tracking — leading the enterprise investment review cadence to drive execution, value realization, and capital discipline.",
+          "Partner with Business Unit Presidents, CFOs, Commercial, Operations, Supply Chain, and Corporate leaders to align financial plans, capital deployment, and execution priorities — driving profitable growth, productivity, margin expansion, and cash flow performance.",
+          "Lead the enterprise Transformation Office, translating strategic investments into execution by directing integration, carve-outs, joint ventures, restructuring, and other cross-functional transformation initiatives to deliver planned financial and operational outcomes.",
           "Lead strategic acquisitions, divestitures, joint ventures, and other portfolio actions from evaluation through execution — strengthening the portfolio, optimizing capital allocation, and maximizing long-term shareholder value.",
         ],
       },
@@ -145,20 +96,20 @@ export const EXPERIENCES: Experience[] = [
     startDate: "2013",
     endDate: "2017",
     summary:
-      "Four years at Kellogg in Battle Creek, a global consumer foods company. He was Vice President, North America Financial Planning & Analysis, and Chief-of-Staff to North America President, for a business of about $9 billion, and before that Senior Director and Director, Corporate Development and Strategy.",
+      "Four years at Kellogg in Battle Creek, a global consumer foods company. He was Vice President, North America Financial Planning & Analysis for a business of about $9 billion, also serving as Chief-of-Staff to the North America President, and before that Senior Director and Director, Corporate Development and Strategy.",
     roles: [
       {
         title:
-          "Vice President, North America Financial Planning & Analysis, and Chief-of-Staff to North America President",
+          "Vice President, North America Financial Planning & Analysis",
         dateRange: "2015 - 2017",
         location: "Battle Creek, Michigan, United States",
         highlights: [
-          "Owned FP&A for Kellogg North America (~$9B) with the business-unit presidents and CFOs across five businesses and Canada — the operating plan, the forecast, the long-range plan, and S&OP — turning pricing, mix, trade, and volume into the decisions.",
-          "As Chief-of-Staff to North America President, set the agenda and ran the operating reviews across five businesses and Canada, so pricing, trade, volume, and cost closed against plan, forecast, and prior year.",
-          "Ran the North America operating cadence — monthly reviews versus plan, forecast, and prior year — and named the drivers, the risks, and the calls.",
-          "Led the financial turnaround plan for Kellogg North America (~$9B), delivering ~$250M of revenue and ~$100M of operating profit improvement.",
-          "Set trade spend, pricing, and mix with Commercial and Sales, and lifted revenue quality and margin on the branded portfolio.",
-          "Put one planning system across the five businesses — common assumptions, metrics, and governance — so North America decided and executed together.",
+          "Led FP&A and performance management for Kellogg North America (~$9B revenue) — partnering with BU Presidents and CFOs across five businesses and Canada; owned annual operating plan, rolling forecasts, long-range planning, and alignment with S&OP and commercial planning processes, translating pricing, mix, trade investment, and volume drivers into actionable decisions.",
+          "As Chief-of-Staff to North America President, set the President's agenda across five businesses and Canada — preparing the operating reviews and aligning business-unit presidents, sales, and functions so pricing, trade, volume, and cost decisions closed against plan, forecast, and prior year.",
+          "Established a disciplined operating cadence — monthly business reviews, KPI dashboards, and variance analysis vs. plan, forecast, and prior year — clearly articulating drivers, risks, and opportunities and enabling leadership to take timely corrective actions.",
+          "Played a key role in a business turnaround — leading financial planning and tracking for portfolio actions, go-to-market changes, and growth initiatives; delivered ~$250M revenue and ~$100M operating profit improvement through rigorous execution, cost restructuring, accountability, and performance management.",
+          "Partnered with Commercial and Sales leadership to improve trade spend effectiveness, pricing strategy, and mix optimization — strengthening revenue quality and margin performance across the branded CPG portfolio.",
+          "Standardized financial planning, forecasting, and performance management across five business units by establishing common planning assumptions, financial metrics, and governance — improving cross-business alignment, decision quality, and execution across Kellogg North America.",
         ],
       },
       {
