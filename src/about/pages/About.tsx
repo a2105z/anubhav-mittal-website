@@ -84,14 +84,15 @@ const About: React.FC = () => {
                   He brings more than 30 years in finance, corporate strategy,
                   and business transformation across global, publicly traded
                   consumer products and agribusiness. At Archer-Daniels-Midland
-                  he was Vice President and Global Head, Corporate &amp;
-                  Business Development, and before that Vice President and Chief
+                  he was Vice President, Global Business Development and
+                  Strategic Finance, and before that Vice President and Chief
                   Financial Officer of Nutrition, an approximately
                   $8&nbsp;billion business, and of Global Pet Solutions, a
                   nearly $1&nbsp;billion business — co-owning the P&amp;L in
-                  both. Before ADM, he was Vice President, North America
-                  Financial Planning &amp; Analysis at Kellogg Company, for a
-                  business of about $9&nbsp;billion, and also served as
+                  both. Before ADM, he was Senior Director, Corporate
+                  Development and Strategy at Kellogg Company, and then Senior
+                  Director, North America Financial Planning &amp; Analysis for
+                  a business of about $9&nbsp;billion, also serving as
                   Chief-of-Staff to the North America President. He has led or
                   co-led about $12&nbsp;billion of transactions through close
                   and value capture.

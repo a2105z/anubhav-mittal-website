@@ -70,11 +70,11 @@ export const EXPERIENCES: Experience[] = [
     startDate: "2017",
     endDate: "2026",
     summary:
-      "Nearly ten years at Archer-Daniels-Midland in Chicago, a global agribusiness and nutrition company. He was Vice President and Global Head, Corporate & Business Development; Vice President and Chief Financial Officer of Nutrition, about an $8 billion business, and of Global Pet Solutions, nearly $1 billion, co-owning the P&L in both; and Vice President, Corporate Development and Mergers & Acquisitions.",
+      "Nearly ten years at Archer-Daniels-Midland in Chicago, a global agribusiness and nutrition company. He was Vice President, Global Business Development and Strategic Finance; Vice President and Chief Financial Officer of Nutrition, about an $8 billion business, and of Global Pet Solutions, nearly $1 billion, co-owning the P&L in both; and Vice President, Corporate Development and Mergers & Acquisitions.",
     roles: [
       {
         title:
-          "Vice President and Global Head, Corporate & Business Development",
+          "Vice President, Global Business Development and Strategic Finance",
         dateRange: "2025 - 2026",
         location: "Chicago, Illinois, United States",
         highlights: [
@@ -134,11 +134,11 @@ export const EXPERIENCES: Experience[] = [
     startDate: "2013",
     endDate: "2017",
     summary:
-      "Four years at Kellogg in Battle Creek, a global consumer foods company. He was Vice President, North America Financial Planning & Analysis for a business of about $9 billion, also serving as Chief-of-Staff to the North America President, and before that Senior Director and Director, Corporate Development and Strategy.",
+      "Four years at Kellogg in Battle Creek, a global consumer foods company. He was Senior Director, Corporate Development and Strategy, and then Senior Director, North America Financial Planning & Analysis for a business of about $9 billion, also serving as Chief-of-Staff to the North America President.",
     roles: [
       {
         title:
-          "Vice President, North America Financial Planning & Analysis",
+          "Senior Director, North America Financial Planning & Analysis",
         dateRange: "2015 - 2017",
         location: "Battle Creek, Michigan, United States",
         highlights: [
@@ -151,7 +151,7 @@ export const EXPERIENCES: Experience[] = [
         ],
       },
       {
-        title: "Senior Director / Director, Corporate Development and Strategy",
+        title: "Senior Director, Corporate Development and Strategy",
         dateRange: "2013 - 2015",
         location: "Battle Creek, Michigan, United States",
         highlights: [
