@@ -11,7 +11,7 @@ const Experience: React.FC = () => {
           <SectionHeader
             eyebrow="Experience"
             title="Finance career"
-            description="Senior Vice President and Chief Financial Officer, North America at Mondelez from 2030 to 2033, after Senior Vice President, Global Financial Planning & Analysis and Treasury in Chicago from 2027 to 2030. Before Mondelez, Vice President, Global Business Development and Strategic Finance at Archer-Daniels-Midland."
+            description="Executive Vice President and Chief Financial Officer at John Deere from 2034 to 2040, after Senior Vice President and Chief Financial Officer at CNH Industrial in Oak Brook from 2030 to 2034, and at Keystone Cooperative in Indianapolis from 2027 to 2030. Before Keystone, Vice President, Global Business Development and Strategic Finance at Archer-Daniels-Midland."
           />
           <div className="mt-10">
           <ol className="relative">

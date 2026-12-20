@@ -281,7 +281,7 @@ const ContactForm: React.FC = () => {
                   {LOCATION}
                 </p>
                 <p className="mt-1 text-[13px] text-slate-500">
-                  Mondelez International
+                  John Deere
                 </p>
               </div>
             </motion.aside>

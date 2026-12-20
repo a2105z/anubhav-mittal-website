@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
               Anubhav Mittal
               <span className="text-slate-400">
                 {" "}
-                · Senior Vice President and Chief Financial Officer, North America, Mondelez International
+                · Executive Vice President and Chief Financial Officer, John Deere
               </span>
             </p>
           </div>

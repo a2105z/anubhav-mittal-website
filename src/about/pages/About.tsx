@@ -48,9 +48,9 @@ const About: React.FC = () => {
             <div className="md:col-span-4 lg:col-span-3 flex flex-col items-center md:items-start">
               <PortraitFrame />
               <p className="mt-4 text-[11px] uppercase tracking-eyebrow text-slate-400 text-center md:text-left max-w-[340px]">
-                Senior Vice President and Chief Financial Officer, North America
+                Executive Vice President and Chief Financial Officer
                 <span className="block mt-1 normal-case tracking-normal text-[13px] text-slate-500">
-                  Mondelez International
+                  John Deere
                 </span>
               </p>
             </div>
@@ -68,12 +68,12 @@ const About: React.FC = () => {
                   viewport={{ once: true, amount: 0.4 }}
                   transition={{ duration: 0.45 }}
                 >
-                  Anubhav Mittal is Senior Vice President and Chief Financial
-                  Officer, North America at Mondelez International, serving from
-                  2030 to 2033 in East Hanover, New Jersey. From 2027 to 2030 he was Senior
-                  Vice President, Global Financial Planning &amp; Analysis and
-                  Treasury in Chicago, leading the enterprise plan, forecast,
-                  liquidity, and funding.
+                  Anubhav Mittal is Executive Vice President and Chief Financial
+                  Officer at John Deere, serving from 2034 to 2040 in Moline,
+                  Illinois. From 2030 to 2034 he was Senior Vice President and
+                  Chief Financial Officer at CNH Industrial in Oak Brook, and
+                  from 2027 to 2030 he held the same seat at Keystone
+                  Cooperative in Indianapolis.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0, y: 8 }}
